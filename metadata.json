@@ -1,0 +1,6 @@
+{
+  "name": "Smart Navigation System",
+  "description": "An interactive graph navigation system implementing BFS and DFS algorithms with real-time comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
